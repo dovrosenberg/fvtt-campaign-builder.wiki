@@ -1,4 +1,6 @@
-# Foundry Campaign Builder (a world & campaign builder for Foundry VTT) - User Documentation
+# Foundry Campaign Builder 
+# A world & campaign builder for Foundry VTT
+# User Documentation
 
 ## Note: The instructions are still a bit of a work in progress.  I think everything here is correct, but there
 are likely things missing and things may not be in the most obvious place.  Suggested edits or PRs for edits welcome.
