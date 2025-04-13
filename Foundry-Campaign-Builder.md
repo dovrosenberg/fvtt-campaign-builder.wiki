@@ -7,8 +7,7 @@ are likely things missing and things may not be in the most obvious place.  Sugg
 1. [Introduction](#introduction)
 2. [Installation](#installation)
 3. [[Getting Started|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/Getting-Started]]
-
-4. [[World Building|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/World-Building]
+4. [[World Building|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/World-Building]]
    - [Characters](#characters)
    - [Locations](#locations)
    - [Organizations](#organizations)
