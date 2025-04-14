@@ -7,13 +7,10 @@ The goal of this package is to facilitate creating, planning, and running campai
 
 See the [official description](https://github.com/dovrosenberg/fvtt-campaign-builder) for a longer summary of features and functionality.
 
-## FAQ (to move into individual pages)
+## Important note on players vs GM
+The module currently only works for the GM.  Players may see some settings available, but they won't do anything and there is no way to open the main window without having GM permission.
 
-**Q: Can I use this module without the AI features?**
-A: Yes, all AI features are optional. You can manually create and edit all world elements.
-
-**Q: Can players see my world building?**
-A: By default, only the GM can see the world building. Future updates will allow you to selectively share elements with players.
+I intend to change that at some point - in particular creating ways for everyone to contribute to the worldbuilding and for the GM to selectively share pieces of world information/lore with players.  But for now, GM only.
 
 ## Support
 

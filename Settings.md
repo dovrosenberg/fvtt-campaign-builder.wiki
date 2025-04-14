@@ -1,15 +1,22 @@
 # Settings
 
-The module includes several settings to customize your experience:
+## Basic settings
 
-1. **Start Collapsed**: Determines whether sections start collapsed or expanded
-2. **Group Tree by Type**: Organizes the world tree by element type
-3. **Advanced Settings**: Access to additional configuration options
-4. **Species List**: Manage your world's species definitions
-5. **Roll Table Settings**: Configure roll tables for name generation
+- **Start Collapsed**: If set, the directory sidebar will be collapsed when you open the main window.  
+- **Display Session Notes**: If set, when you enter "Play Mode", a separate session notes window will automatically popup to make it easier to take notes mid-session.
+- **Session Display Mode**: By default, the list of sessions in each campaign shows simply the number of the session in the directory sidebar.  This setting lets you display either the session date or the session name intead.
 
-To access these settings:
-1. Click the Settings gear in the Foundry sidebar
-2. Select "Module Settings"
-3. Find the "World & Campaign Builder" section
+## Sub-Menus
+### Advanced Settings
+This is where you configure your backend if you are using Advanced Features.
+- **API Token**: The security token that the backend deploy script gives you
+- **Backend URL**: The url of the backend server (also provided by the backend deploy script)
+
+### Species List
+This lets you manage the list of species in your worlds.  The default species are from the D&D 5E SRD.  This list is important if you want to track what species your characters are, but mostly it's to facilitate more accurate descriptions/images when doing AI generation.
+
+### Roll Table Settings
+This relates to the roll tables used to rapidly generate NPC names, etc. during play.  They are currently only made for AI generation.
+- **Automatically refresh RollTables**: When clicked, the RollTables will replace any used options whenever you restart the module.  This essentially gives you an unlimited supply of unique results.
+- **Default types**: If you choose to turn a created name into a fully-fleshed out entry in your world, these are the types that will be put into the "Type" field by default.  Really just a way to speed up creation.
 

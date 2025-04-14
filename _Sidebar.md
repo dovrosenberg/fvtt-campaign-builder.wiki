@@ -26,4 +26,3 @@
 7. [[Advanced Features|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/Advanced-Features]]
    - [AI Integration](#ai-integration)
    - [Backend Setup](#backend-setup)
-8. [Support](#support)
