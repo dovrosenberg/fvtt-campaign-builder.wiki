@@ -12,6 +12,9 @@ The module currently only works for the GM.  Players may see some settings avail
 
 I intend to change that at some point - in particular creating ways for everyone to contribute to the worldbuilding and for the GM to selectively share pieces of world information/lore with players.  But for now, GM only.
 
+## Terminology
+[TODO - explain "directory", "entry", "world", etc.  Probably move the section from the main description here?]
+
 ## Support
 
 If you encounter issues or have feature requests:
