@@ -1,8 +1,8 @@
 ## Table of Contents
 1. [[Overview|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki]]
-  - [[Introduction|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki]]
-  - [[Players vs GM|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki]]
-  - [[Terminology|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki#terminology]]
+   - [[Introduction|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki]]
+   - [[Players vs GM|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki]]
+   - [[Terminology|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki#terminology]]
 1. [[Getting Started|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/Getting-Started]]
 1. [[Settings|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/Settings]]
 1. [[World Building|https://github.com/dovrosenberg/fvtt-campaign-builder/wiki/World-Building]]
